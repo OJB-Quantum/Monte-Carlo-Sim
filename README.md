@@ -16,6 +16,13 @@ No need to download anything manually. Just run the notebooks.
 
 ---
 
+> Double-Slit Interference Prediction
+
+<img width="2129" height="auto" alt="image" src="https://github.com/user-attachments/assets/c889fb6c-aa09-4098-86a2-99935b4f6450" />
+
+
+---
+
 > 3D Ion Beam Etching Simulation
 
 ![image](https://github.com/user-attachments/assets/bb88bc0b-b620-4e35-b666-704aa6d5e75e)
